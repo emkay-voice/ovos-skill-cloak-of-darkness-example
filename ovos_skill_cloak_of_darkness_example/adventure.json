@@ -1,0 +1,128 @@
+{
+ "format": 1,
+ "id": "cloak-of-darkness",
+ "start": "foyer",
+ "win": "end",
+ "music": {
+  "style": "waltz",
+  "volume": 0.3
+ },
+ "win_music": {
+  "style": "swing",
+  "volume": 0.4
+ },
+ "rooms": {
+  "foyer": {
+   "exits": {
+    "way1": {
+     "to": "cloakroom"
+    },
+    "way2": {
+     "to": "bar"
+    },
+    "way3": {
+     "to": "street",
+     "locked": "never",
+     "locked_say": "locked_foyer_way3"
+    }
+   }
+  },
+  "cloakroom": {
+   "exits": {
+    "way1": {
+     "to": "foyer"
+    }
+   }
+  },
+  "bar": {
+   "exits": {
+    "way1": {
+     "to": "foyer"
+    }
+   },
+   "dark": "has:cloak"
+  },
+  "street": {
+   "exits": {}
+  },
+  "end": {
+   "exits": {}
+  }
+ },
+ "items": {
+  "cloak": {
+   "in": "foyer",
+   "at": [
+    340,
+    350,
+    120
+   ],
+   "take": true
+  },
+  "hook": {
+   "in": "cloakroom",
+   "at": [
+    207,
+    350,
+    120
+   ]
+  },
+  "hung": {
+   "in": "cloakroom",
+   "at": [
+    473,
+    350,
+    120
+   ],
+   "hidden": true
+  },
+  "message": {
+   "in": "bar",
+   "at": [
+    340,
+    350,
+    120
+   ]
+  }
+ },
+ "actions": [
+  {
+   "use": "cloak",
+   "remove": [
+    "cloak"
+   ],
+   "show": [
+    "hung"
+   ],
+   "set": [
+    "cloak-hung"
+   ],
+   "unless": "cloak-hung",
+   "say": "rule_6",
+   "on": "hook"
+  },
+  {
+   "look": "message",
+   "move": "end",
+   "say": "rule_7"
+  }
+ ],
+ "hints": [
+  {
+   "say": [
+    "hint_8",
+    "hint_9",
+    "hint_10"
+   ],
+   "unless": "cloak-hung"
+  },
+  {
+   "say": [
+    "hint_11"
+   ]
+  }
+ ],
+ "inventory": [
+  "cloak"
+ ]
+}

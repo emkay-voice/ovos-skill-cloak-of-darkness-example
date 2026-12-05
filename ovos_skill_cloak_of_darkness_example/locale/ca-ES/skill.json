@@ -1,0 +1,8 @@
+{
+  "name": "Cloak of Darkness",
+  "description": "A tiny adventure in an opera house – the classic first example of interactive fiction, after Roger Firth's Cloak of Darkness.",
+  "examples": [
+    "Juguem a La capa de foscor"
+  ],
+  "icon": "icon.svg"
+}

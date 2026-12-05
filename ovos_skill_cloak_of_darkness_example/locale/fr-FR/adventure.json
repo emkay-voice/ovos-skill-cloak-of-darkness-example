@@ -1,0 +1,116 @@
+{
+ "title": "La cape des ténèbres",
+ "names": [
+  "La cape des ténèbres",
+  "la cape des ténèbres",
+  "l'opéra"
+ ],
+ "about": "",
+ "intro": [
+  "Tu te hâtes dans la nuit pluvieuse de novembre et tu es content de voir les lumières de l'opéra.",
+  "Étrange qu'il n'y ait personne d'autre – mais tu n'es pas venu jusqu'ici pour admirer le temps qu'il fait."
+ ],
+ "win": [
+  "Tu as gagné !",
+  "L'opéra est calme, la sciure est lisse – et quelque part une cape de velours attend patiemment sur sa patère."
+ ],
+ "room.foyer.name": "foyer",
+ "room.foyer.names": [
+  "foyer",
+  "le foyer",
+  "le foyer de l'opéra"
+ ],
+ "room.foyer.description": "Un vaste hall, somptueusement décoré de rouge et d'or, avec des lustres scintillants au-dessus de toi.",
+ "room.cloakroom.name": "vestiaire",
+ "room.cloakroom.names": [
+  "vestiaire",
+  "cloakroom"
+ ],
+ "room.cloakroom.description": "Les murs de cette petite pièce étaient autrefois couverts de patères, mais il n'en reste qu'une.",
+ "room.bar.name": "bar",
+ "room.bar.names": [
+  "bar"
+ ],
+ "room.bar.description": "Le bar, bien plus rustique qu'on ne l'aurait cru après la splendeur du foyer.",
+ "room.street.name": "rue",
+ "room.street.names": [
+  "rue",
+  "street"
+ ],
+ "room.street.description": "La rue sous la pluie.",
+ "room.end.name": "fin",
+ "room.end.names": [
+  "fin",
+  "end"
+ ],
+ "room.end.description": "Fin.",
+ "item.cloak.name": "cape",
+ "item.cloak.names": [
+  "cape",
+  "la cape",
+  "la cape de velours",
+  "cloak"
+ ],
+ "item.cloak.here": "Une belle cape de velours bordée de satin, un peu mouchetée de pluie. Elle est d'un noir si profond qu'elle semble presque aspirer la lumière de la pièce.",
+ "item.cloak.description": "Une belle cape de velours bordée de satin, un peu mouchetée de pluie. Elle est d'un noir si profond qu'elle semble presque aspirer la lumière de la pièce.",
+ "item.hook.name": "patère",
+ "item.hook.names": [
+  "patère",
+  "la patère",
+  "le crochet",
+  "hook"
+ ],
+ "item.hook.here": "Une petite patère en laiton est vissée au mur.",
+ "item.hook.description": "Juste une petite patère en laiton, vissée au mur.",
+ "item.hung.name": "la cape sur la patère",
+ "item.hung.names": [
+  "la cape sur la patère",
+  "hung"
+ ],
+ "item.hung.here": "Ta cape de velours est accrochée à la patère.",
+ "item.hung.description": "Ta cape de velours est accrochée à la patère et absorbe doucement la lumière.",
+ "item.message.name": "message",
+ "item.message.names": [
+  "message",
+  "le message",
+  "la sciure"
+ ],
+ "item.message.here": "On dirait qu'une sorte de message est griffonné dans la sciure du sol.",
+ "item.message.description": "Des mots, écrits dans la sciure.",
+ "exit.foyer.way1.names": [
+  "ouest",
+  "vers l'ouest"
+ ],
+ "exit.foyer.way1.here": "Une porte mène à l'ouest, au vestiaire.",
+ "exit.foyer.way2.names": [
+  "sud",
+  "vers le sud"
+ ],
+ "exit.foyer.way2.here": "Une porte mène au sud, au bar.",
+ "exit.foyer.way3.names": [
+  "nord",
+  "vers le nord",
+  "dehors",
+  "l'entrée"
+ ],
+ "exit.foyer.way3.here": "L'entrée depuis la rue est au nord.",
+ "exit.cloakroom.way1.names": [
+  "est",
+  "vers l'est",
+  "retour"
+ ],
+ "exit.cloakroom.way1.here": "Le chemin du foyer est à l'est.",
+ "exit.bar.way1.names": [
+  "nord",
+  "vers le nord",
+  "retour"
+ ],
+ "exit.bar.way1.here": "Le foyer est au nord.",
+ "say.locked_foyer_way3": "Tu viens juste d'arriver, et en plus le temps dehors semble empirer.",
+ "say.rule_6": "Tu accroches la cape de velours à la patère. Aussitôt, tout l'opéra semble un peu plus clair.",
+ "say.rule_7": "Le message, soigneusement tracé dans la sciure, dit …",
+ "say.hint_8": "L'obscurité semble coller à ta cape.",
+ "say.hint_9": "Y a-t-il un endroit où laisser une cape ?",
+ "say.hint_10": "Dans le vestiaire, dis : accroche la cape à la patère.",
+ "say.hint_11": "Va maintenant au bar et lis le message dans la sciure."
+}

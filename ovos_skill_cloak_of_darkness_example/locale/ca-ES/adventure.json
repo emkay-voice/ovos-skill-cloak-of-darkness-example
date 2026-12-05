@@ -1,0 +1,118 @@
+{
+ "title": "La capa de foscor",
+ "names": [
+  "La capa de foscor",
+  "la capa de foscor",
+  "el teatre de l'òpera"
+ ],
+ "about": "",
+ "intro": [
+  "Corres per la nit plujosa de novembre i t'alegres de veure els llums brillants del teatre de l'òpera.",
+  "Quina cosa més estranya que no hi hagi ningú més, però no has vingut fins aquí per admirar el temps."
+ ],
+ "win": [
+  "Has guanyat!",
+  "El teatre està en silenci, el serradís és llis i, en algun lloc, una capa de vellut espera pacient al seu penjador."
+ ],
+ "room.foyer.name": "vestíbul",
+ "room.foyer.names": [
+  "vestíbul",
+  "el vestíbul",
+  "el vestíbul de l'òpera",
+  "foyer"
+ ],
+ "room.foyer.description": "Un saló ampli, esplèndidament decorat de vermell i or, amb llums d'aranya brillants sobre teu.",
+ "room.cloakroom.name": "guarda-roba",
+ "room.cloakroom.names": [
+  "guarda-roba",
+  "cloakroom"
+ ],
+ "room.cloakroom.description": "Les parets d'aquesta cambreta eren plenes de penjadors, però ara només en queda un.",
+ "room.bar.name": "bar",
+ "room.bar.names": [
+  "bar"
+ ],
+ "room.bar.description": "El bar, molt més rústec del que diries després de l'esplendor del vestíbul.",
+ "room.street.name": "carrer",
+ "room.street.names": [
+  "carrer",
+  "street"
+ ],
+ "room.street.description": "El carrer plujós.",
+ "room.end.name": "final",
+ "room.end.names": [
+  "final",
+  "end"
+ ],
+ "room.end.description": "Fi.",
+ "item.cloak.name": "capa",
+ "item.cloak.names": [
+  "capa",
+  "la capa",
+  "la capa de vellut",
+  "cloak"
+ ],
+ "item.cloak.here": "Una bonica capa de vellut ribetejada de setí, una mica esquitxada de pluja. És tan negra que sembla que xucli la llum de l'habitació.",
+ "item.cloak.description": "Una bonica capa de vellut ribetejada de setí, una mica esquitxada de pluja. És tan negra que sembla que xucli la llum de l'habitació.",
+ "item.hook.name": "penjador",
+ "item.hook.names": [
+  "penjador",
+  "el penjador",
+  "el ganxo",
+  "hook"
+ ],
+ "item.hook.here": "Hi ha un petit penjador de llautó cargolat a la paret.",
+ "item.hook.description": "Només un petit penjador de llautó cargolat a la paret.",
+ "item.hung.name": "la capa al penjador",
+ "item.hung.names": [
+  "la capa al penjador",
+  "hung"
+ ],
+ "item.hung.here": "La teva capa de vellut penja del penjador.",
+ "item.hung.description": "La teva capa de vellut penja del penjador i xucla la llum en silenci.",
+ "item.message.name": "missatge",
+ "item.message.names": [
+  "missatge",
+  "el missatge",
+  "el serradís",
+  "message"
+ ],
+ "item.message.here": "Sembla que hi ha una mena de missatge gargotejat al serradís del terra.",
+ "item.message.description": "Paraules escrites al serradís.",
+ "exit.foyer.way1.names": [
+  "oest",
+  "cap a l'oest"
+ ],
+ "exit.foyer.way1.here": "Una porta porta cap a l'oest, al guarda-roba.",
+ "exit.foyer.way2.names": [
+  "sud",
+  "cap al sud"
+ ],
+ "exit.foyer.way2.here": "Una porta porta cap al sud, al bar.",
+ "exit.foyer.way3.names": [
+  "nord",
+  "cap al nord",
+  "fora",
+  "l'entrada"
+ ],
+ "exit.foyer.way3.here": "L'entrada des del carrer és al nord.",
+ "exit.cloakroom.way1.names": [
+  "est",
+  "cap a l'est",
+  "enrere"
+ ],
+ "exit.cloakroom.way1.here": "El camí de tornada al vestíbul és a l'est.",
+ "exit.bar.way1.names": [
+  "nord",
+  "cap al nord",
+  "enrere"
+ ],
+ "exit.bar.way1.here": "El vestíbul queda al nord.",
+ "say.locked_foyer_way3": "Acabes d'arribar i, a més, sembla que el temps fora empitjora.",
+ "say.rule_6": "Penges la capa de vellut al penjador. De seguida tot el teatre sembla una mica més lluminós.",
+ "say.rule_7": "El missatge, escrit amb cura al serradís, diu…",
+ "say.hint_8": "La foscor sembla enganxar-se a la teva capa.",
+ "say.hint_9": "Hi ha algun lloc on deixar una capa?",
+ "say.hint_10": "Al guarda-roba, digues: penja la capa al penjador.",
+ "say.hint_11": "Ara ves al bar i llegeix el missatge al serradís."
+}

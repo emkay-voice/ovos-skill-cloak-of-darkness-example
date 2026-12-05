@@ -1,0 +1,117 @@
+{
+ "title": "Il mantello dell'oscurità",
+ "names": [
+  "Il mantello dell'oscurità",
+  "il mantello dell'oscurità",
+  "il teatro dell'opera"
+ ],
+ "about": "",
+ "intro": [
+  "Corri nella piovosa notte di novembre e sei felice di vedere le luci del teatro dell'opera.",
+  "Strano che non ci sia nessun altro, ma non sei venuto fin qui per ammirare il tempo."
+ ],
+ "win": [
+  "Hai vinto!",
+  "Il teatro è silenzioso, la segatura è liscia e, da qualche parte, un mantello di velluto aspetta paziente sul suo gancio."
+ ],
+ "room.foyer.name": "foyer",
+ "room.foyer.names": [
+  "foyer",
+  "il foyer",
+  "il foyer del teatro"
+ ],
+ "room.foyer.description": "Un ampio atrio, splendidamente decorato in rosso e oro, con lampadari scintillanti sopra di te.",
+ "room.cloakroom.name": "guardaroba",
+ "room.cloakroom.names": [
+  "guardaroba",
+  "cloakroom"
+ ],
+ "room.cloakroom.description": "Le pareti di questa stanzetta un tempo erano piene di ganci, ma ora ne resta uno solo.",
+ "room.bar.name": "bar",
+ "room.bar.names": [
+  "bar"
+ ],
+ "room.bar.description": "Il bar, molto più rozzo di quanto penseresti dopo lo splendore del foyer.",
+ "room.street.name": "strada",
+ "room.street.names": [
+  "strada",
+  "street"
+ ],
+ "room.street.description": "La strada piovosa.",
+ "room.end.name": "fine",
+ "room.end.names": [
+  "fine",
+  "end"
+ ],
+ "room.end.description": "Fine.",
+ "item.cloak.name": "mantello",
+ "item.cloak.names": [
+  "mantello",
+  "il mantello",
+  "il mantello di velluto",
+  "cloak"
+ ],
+ "item.cloak.here": "Un bel mantello di velluto bordato di raso, un po' spruzzato di pioggia. È così nero che sembra quasi risucchiare la luce dalla stanza.",
+ "item.cloak.description": "Un bel mantello di velluto bordato di raso, un po' spruzzato di pioggia. È così nero che sembra quasi risucchiare la luce dalla stanza.",
+ "item.hook.name": "gancio",
+ "item.hook.names": [
+  "gancio",
+  "il gancio",
+  "l'appendiabiti",
+  "hook"
+ ],
+ "item.hook.here": "Un piccolo gancio d'ottone è avvitato al muro.",
+ "item.hook.description": "Solo un piccolo gancio d'ottone avvitato al muro.",
+ "item.hung.name": "il mantello sul gancio",
+ "item.hung.names": [
+  "il mantello sul gancio",
+  "hung"
+ ],
+ "item.hung.here": "Il tuo mantello di velluto è appeso al gancio.",
+ "item.hung.description": "Il tuo mantello di velluto è appeso al gancio e assorbe la luce in silenzio.",
+ "item.message.name": "messaggio",
+ "item.message.names": [
+  "messaggio",
+  "il messaggio",
+  "la segatura",
+  "message"
+ ],
+ "item.message.here": "Sembra che ci sia una specie di messaggio scarabocchiato nella segatura sul pavimento.",
+ "item.message.description": "Parole scritte nella segatura.",
+ "exit.foyer.way1.names": [
+  "ovest",
+  "a ovest"
+ ],
+ "exit.foyer.way1.here": "Una porta conduce a ovest, al guardaroba.",
+ "exit.foyer.way2.names": [
+  "sud",
+  "a sud"
+ ],
+ "exit.foyer.way2.here": "Una porta conduce a sud, al bar.",
+ "exit.foyer.way3.names": [
+  "nord",
+  "a nord",
+  "fuori",
+  "l'ingresso"
+ ],
+ "exit.foyer.way3.here": "L'ingresso dalla strada è a nord.",
+ "exit.cloakroom.way1.names": [
+  "est",
+  "a est",
+  "indietro"
+ ],
+ "exit.cloakroom.way1.here": "La strada per tornare al foyer è a est.",
+ "exit.bar.way1.names": [
+  "nord",
+  "a nord",
+  "indietro"
+ ],
+ "exit.bar.way1.here": "Il foyer è di nuovo a nord.",
+ "say.locked_foyer_way3": "Sei appena arrivato e, per giunta, il tempo fuori sembra peggiorare.",
+ "say.rule_6": "Appendi il mantello di velluto al gancio. Subito tutto il teatro sembra un po' più luminoso.",
+ "say.rule_7": "Il messaggio, scritto con cura nella segatura, dice…",
+ "say.hint_8": "L'oscurità sembra attaccarsi al tuo mantello.",
+ "say.hint_9": "C'è un posto dove lasciare un mantello?",
+ "say.hint_10": "Nel guardaroba, di': appendi il mantello al gancio.",
+ "say.hint_11": "Ora vai al bar e leggi il messaggio nella segatura."
+}

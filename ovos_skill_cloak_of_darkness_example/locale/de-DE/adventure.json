@@ -1,0 +1,117 @@
+{
+ "title": "Der Mantel der Dunkelheit",
+ "names": [
+  "Der Mantel der Dunkelheit",
+  "der mantel der dunkelheit",
+  "das opernhaus"
+ ],
+ "about": "",
+ "intro": [
+  "Du eilst durch die verregnete Novembernacht und freust dich über die hellen Lichter des Opernhauses.",
+  "Seltsam, dass sonst niemand da ist – aber du bist nicht den ganzen Weg gekommen, um das Wetter zu bewundern."
+ ],
+ "win": [
+  "Du hast gewonnen!",
+  "Das Opernhaus ist still, das Sägemehl liegt glatt – und irgendwo hängt ein Samtmantel geduldig an seinem Haken."
+ ],
+ "room.foyer.name": "foyer",
+ "room.foyer.names": [
+  "foyer",
+  "das foyer",
+  "das foyer des opernhauses"
+ ],
+ "room.foyer.description": "Eine weitläufige Halle, prächtig in Rot und Gold geschmückt, mit glitzernden Kronleuchtern über dir.",
+ "room.cloakroom.name": "garderobe",
+ "room.cloakroom.names": [
+  "garderobe",
+  "cloakroom"
+ ],
+ "room.cloakroom.description": "An den Wänden dieses kleinen Raums hingen einmal viele Haken, jetzt ist nur noch einer übrig.",
+ "room.bar.name": "bar",
+ "room.bar.names": [
+  "bar"
+ ],
+ "room.bar.description": "Die Bar, viel rauer, als man nach der Pracht des Foyers denken würde.",
+ "room.street.name": "straße",
+ "room.street.names": [
+  "straße",
+  "street"
+ ],
+ "room.street.description": "Die verregnete Straße.",
+ "room.end.name": "ende",
+ "room.end.names": [
+  "ende",
+  "end"
+ ],
+ "room.end.description": "Ende.",
+ "item.cloak.name": "mantel",
+ "item.cloak.names": [
+  "mantel",
+  "den mantel",
+  "samtmantel",
+  "cloak"
+ ],
+ "item.cloak.here": "Ein schöner Samtmantel mit Satinbesatz, ein wenig von Regentropfen gesprenkelt. Er ist so tiefschwarz, dass er das Licht fast aus dem Raum zu saugen scheint.",
+ "item.cloak.description": "Ein schöner Samtmantel mit Satinbesatz, ein wenig von Regentropfen gesprenkelt. Er ist so tiefschwarz, dass er das Licht fast aus dem Raum zu saugen scheint.",
+ "item.hook.name": "haken",
+ "item.hook.names": [
+  "haken",
+  "den haken",
+  "messinghaken",
+  "hook"
+ ],
+ "item.hook.here": "Ein kleiner Messinghaken ist an die Wand geschraubt.",
+ "item.hook.description": "Nur ein kleiner Messinghaken, an die Wand geschraubt.",
+ "item.hung.name": "der mantel am haken",
+ "item.hung.names": [
+  "der mantel am haken",
+  "hung"
+ ],
+ "item.hung.here": "Dein Samtmantel hängt am Haken.",
+ "item.hung.description": "Dein Samtmantel hängt am Haken und saugt still das Licht auf.",
+ "item.message.name": "nachricht",
+ "item.message.names": [
+  "nachricht",
+  "die nachricht",
+  "das sägemehl",
+  "message"
+ ],
+ "item.message.here": "Im Sägemehl auf dem Boden scheint eine Art Nachricht zu stehen.",
+ "item.message.description": "Worte, ins Sägemehl geschrieben.",
+ "exit.foyer.way1.names": [
+  "westen",
+  "nach westen"
+ ],
+ "exit.foyer.way1.here": "Ein Durchgang führt nach Westen zur Garderobe.",
+ "exit.foyer.way2.names": [
+  "süden",
+  "nach süden"
+ ],
+ "exit.foyer.way2.here": "Ein Durchgang führt nach Süden zur Bar.",
+ "exit.foyer.way3.names": [
+  "norden",
+  "nach norden",
+  "raus",
+  "nach draußen"
+ ],
+ "exit.foyer.way3.here": "Der Eingang von der Straße liegt im Norden.",
+ "exit.cloakroom.way1.names": [
+  "osten",
+  "nach osten",
+  "zurück"
+ ],
+ "exit.cloakroom.way1.here": "Der Weg zurück ins Foyer ist im Osten.",
+ "exit.bar.way1.names": [
+  "norden",
+  "nach norden",
+  "zurück"
+ ],
+ "exit.bar.way1.here": "Das Foyer liegt zurück im Norden.",
+ "say.locked_foyer_way3": "Du bist gerade erst angekommen, und außerdem scheint das Wetter draußen schlimmer zu werden.",
+ "say.rule_6": "Du hängst den Samtmantel an den Haken. Sofort wirkt das ganze Opernhaus ein bisschen heller.",
+ "say.rule_7": "Die Nachricht, sauber ins Sägemehl geschrieben, lautet …",
+ "say.hint_8": "Die Dunkelheit scheint an deinem Mantel zu kleben.",
+ "say.hint_9": "Gibt es einen Ort, an dem man einen Mantel lassen kann?",
+ "say.hint_10": "Sag in der Garderobe: häng den Mantel an den Haken.",
+ "say.hint_11": "Geh jetzt in die Bar und lies die Nachricht im Sägemehl."
+}

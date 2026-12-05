@@ -1,0 +1,118 @@
+{
+ "title": "A capa da escuridão",
+ "names": [
+  "A capa da escuridão",
+  "a capa da escuridão",
+  "o teatro da ópera"
+ ],
+ "about": "",
+ "intro": [
+  "Você corre pela noite chuvosa de novembro e fica feliz ao ver as luzes do teatro da ópera.",
+  "Estranho não haver mais ninguém – mas você não veio até aqui para admirar o tempo."
+ ],
+ "win": [
+  "Você venceu!",
+  "O teatro está em silêncio, a serragem está lisa – e, em algum lugar, uma capa de veludo espera paciente no seu gancho."
+ ],
+ "room.foyer.name": "saguão",
+ "room.foyer.names": [
+  "saguão",
+  "o saguão",
+  "o hall",
+  "foyer"
+ ],
+ "room.foyer.description": "Um amplo salão, esplendidamente decorado em vermelho e dourado, com lustres cintilantes sobre você.",
+ "room.cloakroom.name": "guarda-volumes",
+ "room.cloakroom.names": [
+  "guarda-volumes",
+  "cloakroom"
+ ],
+ "room.cloakroom.description": "As paredes desta salinha já estiveram cheias de ganchos, mas agora só resta um.",
+ "room.bar.name": "bar",
+ "room.bar.names": [
+  "bar"
+ ],
+ "room.bar.description": "O bar, muito mais rústico do que se imaginaria depois do esplendor do saguão.",
+ "room.street.name": "rua",
+ "room.street.names": [
+  "rua",
+  "street"
+ ],
+ "room.street.description": "A rua chuvosa.",
+ "room.end.name": "fim",
+ "room.end.names": [
+  "fim",
+  "end"
+ ],
+ "room.end.description": "Fim.",
+ "item.cloak.name": "capa",
+ "item.cloak.names": [
+  "capa",
+  "a capa",
+  "a capa de veludo",
+  "cloak"
+ ],
+ "item.cloak.here": "Uma bela capa de veludo debruada de cetim, um pouco salpicada de chuva. É tão negra que quase parece sugar a luz da sala.",
+ "item.cloak.description": "Uma bela capa de veludo debruada de cetim, um pouco salpicada de chuva. É tão negra que quase parece sugar a luz da sala.",
+ "item.hook.name": "gancho",
+ "item.hook.names": [
+  "gancho",
+  "o gancho",
+  "o cabide",
+  "hook"
+ ],
+ "item.hook.here": "Um pequeno gancho de latão está parafusado na parede.",
+ "item.hook.description": "Só um pequeno gancho de latão parafusado na parede.",
+ "item.hung.name": "a capa no gancho",
+ "item.hung.names": [
+  "a capa no gancho",
+  "hung"
+ ],
+ "item.hung.here": "Sua capa de veludo está pendurada no gancho.",
+ "item.hung.description": "Sua capa de veludo está pendurada no gancho, absorvendo a luz em silêncio.",
+ "item.message.name": "mensagem",
+ "item.message.names": [
+  "mensagem",
+  "a mensagem",
+  "a serragem",
+  "message"
+ ],
+ "item.message.here": "Parece haver uma espécie de mensagem rabiscada na serragem do chão.",
+ "item.message.description": "Palavras escritas na serragem.",
+ "exit.foyer.way1.names": [
+  "oeste",
+  "para oeste"
+ ],
+ "exit.foyer.way1.here": "Uma porta leva a oeste, ao guarda-volumes.",
+ "exit.foyer.way2.names": [
+  "sul",
+  "para sul"
+ ],
+ "exit.foyer.way2.here": "Uma porta leva a sul, ao bar.",
+ "exit.foyer.way3.names": [
+  "norte",
+  "para norte",
+  "para fora",
+  "a entrada"
+ ],
+ "exit.foyer.way3.here": "A entrada da rua fica a norte.",
+ "exit.cloakroom.way1.names": [
+  "leste",
+  "para leste",
+  "voltar"
+ ],
+ "exit.cloakroom.way1.here": "O caminho de volta ao saguão fica a leste.",
+ "exit.bar.way1.names": [
+  "norte",
+  "para norte",
+  "voltar"
+ ],
+ "exit.bar.way1.here": "O saguão fica de volta ao norte.",
+ "say.locked_foyer_way3": "Você acabou de chegar e, além disso, o tempo lá fora parece piorar.",
+ "say.rule_6": "Você pendura a capa de veludo no gancho. Na hora, o teatro inteiro parece um pouco mais claro.",
+ "say.rule_7": "A mensagem, escrita com cuidado na serragem, diz…",
+ "say.hint_8": "A escuridão parece grudar na sua capa.",
+ "say.hint_9": "Há algum lugar para deixar uma capa?",
+ "say.hint_10": "No guarda-volumes, diga: pendure a capa no gancho.",
+ "say.hint_11": "Agora vá ao bar e leia a mensagem na serragem."
+}

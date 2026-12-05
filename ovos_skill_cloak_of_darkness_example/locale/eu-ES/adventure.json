@@ -1,0 +1,119 @@
+{
+ "title": "Iluntasunaren kapa",
+ "names": [
+  "Iluntasunaren kapa",
+  "kapa",
+  "opera antzokia"
+ ],
+ "about": "",
+ "intro": [
+  "Azaroko gau euritsuan zehar presaka zoaz, eta pozten zara opera antzokiaren argi distiratsuak ikusteaz.",
+  "Arraroa da beste inor ez egotea – baina ez zara hona etorri eguraldia miresteko."
+ ],
+ "win": [
+  "Irabazi duzu!",
+  "Antzokia isilik dago, zerrautsa leun dago – eta nonbait belusezko kapa bat pazientziaz zain dago bere esekigailuan."
+ ],
+ "room.foyer.name": "atondoa",
+ "room.foyer.names": [
+  "atondoa",
+  "atondora",
+  "operako atondoa",
+  "foyer"
+ ],
+ "room.foyer.description": "Areto zabal bat, gorriz eta urrez ederki apaindua, lanpara distiratsuak zure gainean dituela.",
+ "room.cloakroom.name": "jantzitegia",
+ "room.cloakroom.names": [
+  "jantzitegia",
+  "cloakroom"
+ ],
+ "room.cloakroom.description": "Gela txiki honetako hormak esekigailuz beteta zeuden garai batean, baina orain bakarra geratzen da.",
+ "room.bar.name": "taberna",
+ "room.bar.names": [
+  "taberna",
+  "bar"
+ ],
+ "room.bar.description": "Taberna, atondoaren distiraren ondoren espero zitekeena baino askoz zakarragoa.",
+ "room.street.name": "kalea",
+ "room.street.names": [
+  "kalea",
+  "street"
+ ],
+ "room.street.description": "Kale euritsua.",
+ "room.end.name": "amaiera",
+ "room.end.names": [
+  "amaiera",
+  "end"
+ ],
+ "room.end.description": "Amaiera.",
+ "item.cloak.name": "kapa",
+ "item.cloak.names": [
+  "kapa",
+  "belusezko kapa",
+  "nire kapa",
+  "cloak"
+ ],
+ "item.cloak.here": "Belusezko kapa eder bat, satinezko ertzarekin, euri tantaz pixka bat zipriztindua. Hain da beltza, ezen gelako argia xurgatzen duela dirudien.",
+ "item.cloak.description": "Belusezko kapa eder bat, satinezko ertzarekin, euri tantaz pixka bat zipriztindua. Hain da beltza, ezen gelako argia xurgatzen duela dirudien.",
+ "item.hook.name": "esekigailua",
+ "item.hook.names": [
+  "esekigailua",
+  "esekigailuan",
+  "kakoa",
+  "hook"
+ ],
+ "item.hook.here": "Letoizko esekigailu txiki bat dago hormari torlojuz lotuta.",
+ "item.hook.description": "Letoizko esekigailu txiki bat besterik ez, hormari torlojuz lotua.",
+ "item.hung.name": "kapa esekigailuan",
+ "item.hung.names": [
+  "kapa esekigailuan",
+  "hung"
+ ],
+ "item.hung.here": "Zure belusezko kapa esekigailuan dago zintzilik.",
+ "item.hung.description": "Zure belusezko kapa esekigailuan dago zintzilik, argia isilean xurgatzen.",
+ "item.message.name": "mezua",
+ "item.message.names": [
+  "mezua",
+  "zerrautsa",
+  "lurra",
+  "message"
+ ],
+ "item.message.here": "Badirudi lurreko zerrautsean mezu moduko bat idatzita dagoela.",
+ "item.message.description": "Zerrautsean idatzitako hitzak.",
+ "exit.foyer.way1.names": [
+  "mendebaldera",
+  "mendebaldea"
+ ],
+ "exit.foyer.way1.here": "Ate batek mendebaldera darama, jantzitegira.",
+ "exit.foyer.way2.names": [
+  "hegoaldera",
+  "hegoaldea"
+ ],
+ "exit.foyer.way2.here": "Ate batek hegoaldera darama, tabernara.",
+ "exit.foyer.way3.names": [
+  "iparraldera",
+  "iparraldea",
+  "kanpora",
+  "sarrera"
+ ],
+ "exit.foyer.way3.here": "Kaleko sarrera iparraldean dago.",
+ "exit.cloakroom.way1.names": [
+  "ekialdera",
+  "ekialdea",
+  "atzera"
+ ],
+ "exit.cloakroom.way1.here": "Atondora itzultzeko bidea ekialdean dago.",
+ "exit.bar.way1.names": [
+  "iparraldera",
+  "iparraldea",
+  "atzera"
+ ],
+ "exit.bar.way1.here": "Atondoa iparraldean dago berriro.",
+ "say.locked_foyer_way3": "Iritsi berria zara, eta gainera kanpoko eguraldia okertzen ari dela dirudi.",
+ "say.rule_6": "Belusezko kapa esekigailuan zintzilikatzen duzu. Berehala antzoki osoa argiago dagoela dirudi.",
+ "say.rule_7": "Mezuak, zerrautsean txukun idatzita, hau dio…",
+ "say.hint_8": "Badirudi iluntasuna zure kapari itsatsita dagoela.",
+ "say.hint_9": "Ba al dago kapa bat uzteko lekurik?",
+ "say.hint_10": "Jantzitegian, esan: zintzilikatu kapa esekigailuan.",
+ "say.hint_11": "Orain joan tabernara eta irakurri zerrautseko mezua."
+}

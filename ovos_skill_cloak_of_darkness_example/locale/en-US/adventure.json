@@ -1,0 +1,111 @@
+{
+ "title": "Cloak of Darkness",
+ "names": [
+  "Cloak of Darkness",
+  "the cloak of darkness",
+  "the opera house"
+ ],
+ "about": "",
+ "intro": [
+  "Hurrying through the rainy November night, you are glad to see the bright lights of the opera house.",
+  "Odd that nobody else is about – but you haven't come all this way to admire the weather."
+ ],
+ "win": [
+  "You have won!",
+  "The opera house is quiet, the sawdust lies smooth – and somewhere a velvet cloak hangs patiently on its hook."
+ ],
+ "room.foyer.name": "foyer",
+ "room.foyer.names": [
+  "foyer",
+  "the foyer of the opera house",
+  "the hall"
+ ],
+ "room.foyer.description": "A spacious hall, splendidly decorated in red and gold, with glittering chandeliers overhead.",
+ "room.cloakroom.name": "cloakroom",
+ "room.cloakroom.names": [
+  "cloakroom"
+ ],
+ "room.cloakroom.description": "The walls of this small room were clearly once lined with hooks, though now only one remains.",
+ "room.bar.name": "bar",
+ "room.bar.names": [
+  "bar"
+ ],
+ "room.bar.description": "The bar, much rougher than you'd have guessed after the splendour of the foyer.",
+ "room.street.name": "street",
+ "room.street.names": [
+  "street"
+ ],
+ "room.street.description": "The rainy street.",
+ "room.end.name": "end",
+ "room.end.names": [
+  "end"
+ ],
+ "room.end.description": "The end.",
+ "item.cloak.name": "cloak",
+ "item.cloak.names": [
+  "cloak",
+  "velvet cloak",
+  "the velvet cloak"
+ ],
+ "item.cloak.here": "A handsome cloak of velvet trimmed with satin, slightly spattered with raindrops. Its blackness is so deep that it almost seems to suck the light from the room.",
+ "item.cloak.description": "A handsome cloak of velvet trimmed with satin, slightly spattered with raindrops. Its blackness is so deep that it almost seems to suck the light from the room.",
+ "item.hook.name": "hook",
+ "item.hook.names": [
+  "hook",
+  "the brass hook",
+  "peg"
+ ],
+ "item.hook.here": "A small brass hook is screwed to the wall.",
+ "item.hook.description": "Just a small brass hook, screwed to the wall.",
+ "item.hung.name": "the cloak on the hook",
+ "item.hung.names": [
+  "the cloak on the hook",
+  "hung"
+ ],
+ "item.hung.here": "Your velvet cloak hangs on the hook.",
+ "item.hung.description": "Your velvet cloak hangs on the hook, quietly soaking up the light.",
+ "item.message.name": "message",
+ "item.message.names": [
+  "message",
+  "the sawdust",
+  "sawdust"
+ ],
+ "item.message.here": "There seems to be some sort of message scrawled in the sawdust on the floor.",
+ "item.message.description": "Words, written in the sawdust.",
+ "exit.foyer.way1.names": [
+  "west",
+  "the doorway west"
+ ],
+ "exit.foyer.way1.here": "A doorway leads west to the cloakroom.",
+ "exit.foyer.way2.names": [
+  "south",
+  "the doorway south"
+ ],
+ "exit.foyer.way2.here": "A doorway leads south to the bar.",
+ "exit.foyer.way3.names": [
+  "north",
+  "outside",
+  "out",
+  "the entrance"
+ ],
+ "exit.foyer.way3.here": "The entrance from the street is to the north.",
+ "exit.cloakroom.way1.names": [
+  "east",
+  "back",
+  "out"
+ ],
+ "exit.cloakroom.way1.here": "The way back to the foyer is east.",
+ "exit.bar.way1.names": [
+  "north",
+  "back",
+  "out"
+ ],
+ "exit.bar.way1.here": "The foyer is back to the north.",
+ "say.locked_foyer_way3": "You've only just arrived, and besides, the weather outside seems to be getting worse.",
+ "say.rule_6": "You hang the velvet cloak on the hook. At once the whole opera house seems a little brighter.",
+ "say.rule_7": "The message, neatly marked in the sawdust, reads …",
+ "say.hint_8": "The darkness seems to cling to your cloak.",
+ "say.hint_9": "Is there somewhere to leave a cloak?",
+ "say.hint_10": "In the cloakroom, say: hang the cloak on the hook.",
+ "say.hint_11": "Now go to the bar and read the message in the sawdust."
+}
