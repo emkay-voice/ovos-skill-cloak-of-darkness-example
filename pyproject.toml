@@ -27,4 +27,4 @@ Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cloak-of-darkne
 packages = ["ovos_skill_cloak_of_darkness_example"]
 
 [tool.setuptools.package-data]
-ovos_skill_cloak_of_darkness_example = ["locale/**/*"]
+ovos_skill_cloak_of_darkness_example = ["locale/**/*", "media/*", "faces/*", "*.json"]
